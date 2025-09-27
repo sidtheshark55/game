@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bj5v7a4s4s31w"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D"]
